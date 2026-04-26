@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DebtFlow}",
+            "name": "Debug DebtFlow",
+            "target": "DebtFlow",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug DebtFlow"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:DebtFlow}",
+            "name": "Release DebtFlow",
+            "target": "DebtFlow",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release DebtFlow"
+        }
+    ]
+}
